@@ -3,15 +3,6 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=jhonyalexi&label=Profile%20views&color=0e75b6&style=flat" alt="jhonyalexi" /> </p>
 
-
-- 🌱 I’m currently learning **React**
-
-- 👨‍💻 All of my projects are available at [https://jhonyalbayero.netlify.app/](https://jhonyalbayero.netlify.app/)
-
-- 📫 How to reach me **jhonyalbay@gmail.com**
-
-- ⚡ Fun fact **I ride bicycles and take pictures!**
-
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://twitter.com/jhonyalexii" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="jhonyalexii" height="30" width="40" /></a>
